@@ -17,7 +17,7 @@ The model is trained on sonar data and uses classification techniques to identif
 - NumPy
 - Pandas
 - Scikit-learn
-- Google Colab
+- Google Colab 
 
 ## Project Workflow
 1. Data Collection
