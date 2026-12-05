@@ -14,7 +14,7 @@ The model is trained on sonar data and uses classification techniques to identif
 
 ## Technologies Used
 - Python
-- NumPy
+- NumPy   
 - Pandas
 - Scikit-learn
 - Google Colab 
